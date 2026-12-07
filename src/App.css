@@ -1,0 +1,18 @@
+.app {
+  text-align: center;
+  padding: 2rem;
+}
+
+.clock-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.toggle-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
